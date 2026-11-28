@@ -1,0 +1,46 @@
+
+name: Update NHL Statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 13 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nhl-data-update
+  cancel-in-progress: false
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Retrieve NHL statistics
+        run: python fetch_nhl.py
+
+      - name: Save updated statistics
+        run: |
+          git config user.name "RedOutlier Hockey Bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nhl-stats.json
+          if git diff --cached --quiet; then
+            echo "No changes to save"
+          else
+            git commit -m "Update NHL player statistics"
+            git push
+          fi
