@@ -1,0 +1,558 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carey Lee's Hockey Challenge Predictor</title>
+
+<style>
+:root {
+  --navy: #0b1830;
+  --panel: #172b49;
+  --blue: #65c7ff;
+  --green: #42df9b;
+  --red: #ff6577;
+  --gold: #ffce69;
+  --muted: #a7b9d1;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--navy);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+main {
+  max-width: 1000px;
+  margin: auto;
+  padding: 18px;
+}
+header {
+  background: linear-gradient(135deg,#164c80,#102440);
+  border-bottom: 4px solid var(--blue);
+  padding: 30px 15px;
+  text-align: center;
+  border-radius: 18px;
+}
+h1 {
+  margin: 10px 0;
+  font-size: clamp(24px,5vw,36px);
+}
+h2 { color: var(--blue); }
+h3 { margin-top: 0; }
+.subtitle {
+  color: var(--blue);
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.panel {
+  background: var(--panel);
+  padding: 20px;
+  border-radius: 15px;
+  margin-top: 18px;
+}
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 10px;
+  margin: 18px 0;
+}
+.stat {
+  background: var(--panel);
+  border-radius: 12px;
+  padding: 15px 8px;
+  text-align: center;
+}
+.stat strong {
+  display: block;
+  font-size: 26px;
+  color: var(--gold);
+  margin: 8px 0;
+}
+label {
+  display: block;
+  color: var(--muted);
+  margin: 12px 0 5px;
+}
+input, select, textarea {
+  width: 100%;
+  background: #0b1830;
+  color: white;
+  border: 1px solid #426181;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 16px;
+}
+button {
+  border: none;
+  border-radius: 9px;
+  padding: 12px 18px;
+  background: var(--blue);
+  color: #08182d;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 12px;
+}
+button:hover { opacity: .85; }
+button.secondary {
+  background: #344d70;
+  color: white;
+}
+button.danger {
+  background: #873547;
+  color: white;
+}
+.player {
+  background: #192f50;
+  border-left: 5px solid var(--blue);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+.player.top {
+  border-left-color: var(--gold);
+}
+.player-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+.score {
+  color: var(--green);
+  font-size: 28px;
+  font-weight: bold;
+}
+.bar {
+  height: 8px;
+  background: #344763;
+  border-radius: 8px;
+  overflow: hidden;
+  margin: 12px 0;
+}
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg,#2da9ff,#42df9b);
+}
+details { margin-top: 12px; }
+summary {
+  cursor: pointer;
+  color: var(--blue);
+  font-weight: bold;
+}
+.games {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 12px 0;
+}
+.game {
+  width: 28px;
+  height: 28px;
+  border-radius: 5px;
+  display: grid;
+  place-items: center;
+  font-weight: bold;
+}
+.goal {
+  background: #16865a;
+}
+.no-goal {
+  background: #a1384c;
+}
+.tag {
+  display: inline-block;
+  color: var(--gold);
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+footer {
+  text-align: center;
+  color: var(--muted);
+  padding: 25px 10px;
+  font-size: 12px;
+}
+@media(max-width:500px) {
+  main { padding: 10px; }
+  .panel { padding: 14px; }
+  .stat strong { font-size: 20px; }
+}
+</style>
+</head>
+
+<body>
+<main>
+
+<header>
+  <div style="font-size:42px">🏒 🥅 🏒</div>
+  <h1>Carey Lee's Hockey Challenge Predictor</h1>
+  <div class="subtitle">
+    FREQUENCY OVER ABUNDANCE
+  </div>
+  <p id="today"></p>
+</header>
+
+<div class="stats">
+  <div class="stat">
+    🏒
+    <strong id="playerCount">0</strong>
+    Players
+  </div>
+  <div class="stat">
+    🎯
+    <strong id="pickCount">0/3</strong>
+    Top Picks
+  </div>
+  <div class="stat">
+    📊
+    <strong>80%</strong>
+    Season Weight
+  </div>
+</div>
+
+<section class="panel">
+  <h2>🏆 Today's Top Picks</h2>
+  <p class="muted">
+    Ranked by scoring consistency, not total goals.
+    Expand any player card to see the reasoning.
+  </p>
+  <div id="recommendations"></div>
+</section>
+
+<section class="panel">
+  <h2>➕ Add a Player</h2>
+
+  <label for="name">Player name</label>
+  <input id="name" placeholder="e.g. Leon Draisaitl">
+
+  <label for="team">NHL team</label>
+  <input id="team" placeholder="e.g. Edmonton Oilers">
+
+  <label for="group">Challenge category</label>
+  <select id="group">
+    <option value="1">Pick #1</option>
+    <option value="2">Pick #2</option>
+    <option value="3">Pick #3</option>
+  </select>
+
+  <label for="logs">Season game log — oldest to newest</label>
+  <textarea id="logs" rows="4"
+    placeholder="0,1,0,2,1,0,3,1,0,1"></textarea>
+
+  <p class="muted">
+    Enter goals scored in each game, separated by commas.
+    A hat trick counts as one scoring game, just like
+    a single goal. Only include games the player played.
+  </p>
+
+  <button onclick="addPlayer()">🏒 Add &amp; Rank Player</button>
+  <button class="secondary" onclick="loadDemo()">
+    Load Demo
+  </button>
+</section>
+
+<section class="panel">
+  <h2>📋 All Player Rankings</h2>
+  <div id="rankings"></div>
+  <button class="danger" onclick="clearPlayers()">
+    Clear All Players
+  </button>
+</section>
+
+<section class="panel">
+  <h2>🧠 How Our Algorithm Works</h2>
+  <p>
+    We predict whether a player will score at least
+    one goal, rather than how many goals they will score.
+  </p>
+  <p>🔵 Season scoring frequency: 80%</p>
+  <p>🟢 Last 10 games scoring frequency: 20%</p>
+  <p class="muted">
+    These are initial experimental weights.
+    The ranking score is not a calibrated probability.
+    Opponent strength, ice time and power-play data
+    will be added after the live data connection.
+  </p>
+</section>
+
+<footer>
+  🏒 RedOutlier Hockey Analytics<br>
+  Independent hockey prediction project<br>
+  Version 1.0 • Manual data entry
+</footer>
+
+</main>
+
+<script>
+let players = [];
+
+try {
+  players = JSON.parse(
+    localStorage.getItem("hockeyPlayers") || "[]"
+  );
+  if (!Array.isArray(players)) players = [];
+} catch {
+  players = [];
+}
+
+document.getElementById("today").textContent =
+  new Date().toLocaleDateString("en-CA", {
+    weekday: "long",
+    month: "long",
+    day: "numeric",
+    year: "numeric"
+  });
+
+function frequency(logs) {
+  if (!logs.length) return 0;
+  return logs.filter(g => g > 0).length / logs.length;
+}
+
+function calculate(player) {
+  const season = frequency(player.logs);
+  const recentLogs = player.logs.slice(-10);
+  const recent = frequency(recentLogs);
+
+  return {
+    season,
+    recent,
+    recentLogs,
+    scoringGames: player.logs.filter(g => g > 0).length,
+    totalGoals: player.logs.reduce((a,b) => a+b,0),
+    score: season * 0.8 + recent * 0.2
+  };
+}
+
+function pct(n) {
+  return (n * 100).toFixed(1) + "%";
+}
+
+function escapeHTML(value) {
+  return String(value).replace(/[&<>"']/g, c => ({
+    "&":"&amp;",
+    "<":"&lt;",
+    ">":"&gt;",
+    '"':"&quot;",
+    "'":"&#39;"
+  })[c]);
+}
+
+function save() {
+  try {
+    localStorage.setItem(
+      "hockeyPlayers", JSON.stringify(players)
+    );
+  } catch {
+    alert("Browser storage is unavailable.");
+  }
+  render();
+}
+
+function addPlayer() {
+  const name = document.getElementById("name").value.trim();
+  const team = document.getElementById("team").value.trim();
+  const group = Number(document.getElementById("group").value);
+  const raw = document.getElementById("logs").value.trim();
+  const entries = raw.split(/[,\s]+/);
+
+  if (!name || !raw ||
+      entries.some(v => !/^\d+$/.test(v))) {
+    alert("Enter a player name and valid game log.");
+    return;
+  }
+
+  const logs = entries.map(Number);
+
+  players = players.filter(p =>
+    !(p.name.toLowerCase() === name.toLowerCase()
+      && p.group === group)
+  );
+
+  players.push({
+    id: Date.now().toString(),
+    name, team, group, logs,
+    demo: false
+  });
+
+  save();
+
+  document.getElementById("name").value = "";
+  document.getElementById("team").value = "";
+  document.getElementById("logs").value = "";
+}
+
+function playerCard(player, top) {
+  const s = calculate(player);
+
+  const games = s.recentLogs.map(g =>
+    `<span class="game ${g > 0 ? "goal" : "no-goal"}"
+      title="${g} goals">${g > 0 ? "✓" : "×"}</span>`
+  ).join("");
+
+  return `
+    <article class="player ${top ? "top" : ""}">
+      <div class="tag">
+        ${top ? "🏆 TOP PICK" : "🏒 CANDIDATE"}
+        ${player.demo ? " • DEMO" : ""}
+      </div>
+
+      <div class="player-heading">
+        <div>
+          <strong>Pick #${player.group}</strong>
+          <h3 style="margin:6px 0">
+            ${escapeHTML(player.name)}
+          </h3>
+          <span class="muted">
+            ${escapeHTML(player.team)}
+          </span>
+        </div>
+        <div style="text-align:right">
+          <div class="score">${pct(s.score)}</div>
+          <div class="muted">Ranking score</div>
+        </div>
+      </div>
+
+      <div class="bar">
+        <div class="fill"
+          style="width:${s.score*100}%"></div>
+      </div>
+
+      <details>
+        <summary>🔍 Why this player?</summary>
+
+        <p>Season frequency:
+          <strong>${pct(s.season)}</strong>
+        </p>
+
+        <p>Scored in ${s.scoringGames}
+          of ${player.logs.length} games.</p>
+
+        <p>Recent frequency:
+          <strong>${pct(s.recent)}</strong>
+        </p>
+
+        <p class="muted">
+          Most recent ${s.recentLogs.length} games
+          (oldest to newest)
+        </p>
+
+        <div class="games">${games}</div>
+
+        <p class="muted">
+          🟢 Scored at least once
+          &nbsp; 🔴 No goal
+        </p>
+
+        <p>Total goals: ${s.totalGoals}</p>
+
+        <p>
+          Ranking calculation:<br>
+          80% × ${pct(s.season)} +
+          20% × ${pct(s.recent)}
+          = <strong>${pct(s.score)}</strong>
+        </p>
+
+        <p class="muted">
+          A multi-goal game receives no extra
+          credit in the frequency calculation.
+          ${player.logs.length < 10
+            ? "Warning: limited sample size." : ""}
+        </p>
+      </details>
+    </article>`;
+}
+
+function render() {
+  let topHTML = "";
+  let allHTML = "";
+  let groupsFilled = 0;
+
+  for (let group = 1; group <= 3; group++) {
+    const ranked = players
+      .filter(p => p.group === group)
+      .sort((a,b) =>
+        calculate(b).score - calculate(a).score
+        || b.logs.length - a.logs.length
+      );
+
+    if (ranked.length) {
+      groupsFilled++;
+      topHTML += playerCard(ranked[0], true);
+    } else {
+      topHTML += `
+        <div class="player">
+          <strong>🥅 Pick #${group}</strong>
+          <p class="muted">No players entered yet.</p>
+        </div>`;
+    }
+
+    allHTML += `<h3>Pick #${group}</h3>`;
+
+    allHTML += ranked.length
+      ? ranked.map(p => playerCard(p,false)).join("")
+      : '<p class="muted">No candidates.</p>';
+  }
+
+  document.getElementById("recommendations")
+    .innerHTML = topHTML;
+
+  document.getElementById("rankings")
+    .innerHTML = allHTML;
+
+  document.getElementById("playerCount")
+    .textContent = players.length;
+
+  document.getElementById("pickCount")
+    .textContent = groupsFilled + "/3";
+}
+
+function loadDemo() {
+  if (players.length &&
+      !confirm("Replace existing players with demo data?")) {
+    return;
+  }
+
+  players = [
+    {
+      id:"demo1", name:"Demo Player A",
+      team:"Example Team", group:1, demo:true,
+      logs:[1,0,1,1,0,1,1,0,1,1]
+    },
+    {
+      id:"demo2", name:"Demo Player B",
+      team:"Example Team", group:1, demo:true,
+      logs:[3,0,0,3,0,0,3,0,0,0]
+    },
+    {
+      id:"demo3", name:"Demo Player C",
+      team:"Example Team", group:2, demo:true,
+      logs:[0,1,0,1,1,0,1,0,0,1]
+    },
+    {
+      id:"demo4", name:"Demo Player D",
+      team:"Example Team", group:3, demo:true,
+      logs:[0,0,1,0,0,1,0,0,1,0]
+    }
+  ];
+
+  save();
+}
+
+function clearPlayers() {
+  if (confirm("Delete all saved players?")) {
+    players = [];
+    save();
+  }
+}
+
+render();
+</script>
+</body>
+</html>
