@@ -554,5 +554,58 @@ function clearPlayers() {
 
 render();
 </script>
+
+<script src="nhl-data.js"></script>
+<script>
+async function connectNHL() {
+  const status = document.createElement("div");
+  status.style.cssText =
+    "padding:15px;text-align:center;color:#38bdf8";
+  status.textContent = "Connecting to NHL statistics...";
+  document.body.prepend(status);
+
+  try {
+    const players = await NHLData.getPlayers();
+
+    status.textContent =
+      "🏒 NHL Data Connected — " +
+      players.length + " players loaded";
+
+    const names = document.createElement("datalist");
+    names.id = "nhl-player-list";
+
+    players.forEach(player => {
+      const option = document.createElement("option");
+      option.value = player.name;
+      names.appendChild(option);
+    });
+
+    document.body.appendChild(names);
+
+    const nameInput = document.getElementById("name");
+    nameInput.setAttribute("list", names.id);
+
+    nameInput.addEventListener("change", () => {
+      const player = players.find(p =>
+        p.name.toLowerCase() ===
+        nameInput.value.trim().toLowerCase()
+      );
+
+      if (player) {
+        document.getElementById("team").value =
+          player.team;
+        document.getElementById("logs").value =
+          player.logs.join(",");
+      }
+    });
+
+  } catch (error) {
+    status.textContent =
+      "NHL data unavailable: " + error.message;
+  }
+}
+
+connectNHL();
+</script>
 </body>
 </html>
