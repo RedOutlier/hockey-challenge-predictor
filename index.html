@@ -212,7 +212,7 @@ footer {
   </div>
   <div class="stat">
     📊
-    <strong>80%</strong>
+    <strong>50%</strong>
     Season Weight
   </div>
 </div>
@@ -272,8 +272,8 @@ footer {
     We predict whether a player will score at least
     one goal, rather than how many goals they will score.
   </p>
-  <p>🔵 Season scoring frequency: 80%</p>
-  <p>🟢 Last 10 games scoring frequency: 20%</p>
+  <p>🔵 Season scoring frequency: 50%</p>
+  <p>🟢 Last 20 games: 20% | Last 10 games: 20% | Last 5 games: 10%</p>
   <p class="muted">
     These are initial experimental weights.
     The ranking score is not a calibrated probability.
@@ -316,20 +316,34 @@ function frequency(logs) {
 }
 
 function calculate(player) {
-  const season = frequency(player.logs);
-  const recentLogs = player.logs.slice(-10);
+  const logs = player.logs;
+  const season = frequency(logs);
+  const recentLogs = logs.slice(-10);
   const recent = frequency(recentLogs);
+  const last5 = frequency(logs.slice(-5));
+  const last20 = frequency(logs.slice(-20));
+
+  const reliability = logs.length / (logs.length + 10);
+
+  const rawScore =
+    season * 0.50 +
+    last20 * 0.20 +
+    recent * 0.20 +
+    last5 * 0.10;
+
+  const score =
+    rawScore * reliability +
+    0.10 * (1 - reliability);
 
   return {
     season,
     recent,
     recentLogs,
-    scoringGames: player.logs.filter(g => g > 0).length,
-    totalGoals: player.logs.reduce((a,b) => a+b,0),
-    score: season * 0.8 + recent * 0.2
+    scoringGames: logs.filter(g => g > 0).length,
+    totalGoals: logs.reduce((a,b) => a+b,0),
+    score
   };
 }
-
 function pct(n) {
   return (n * 100).toFixed(1) + "%";
 }
@@ -453,11 +467,14 @@ function playerCard(player, top) {
         <p>Total goals: ${s.totalGoals}</p>
 
         <p>
-          Ranking calculation:<br>
-          80% × ${pct(s.season)} +
-          20% × ${pct(s.recent)}
-          = <strong>${pct(s.score)}</strong>
-        </p>
+  Ranking calculation:<br>
+  Season: 50%<br>
+  Last 20 games: 20%<br>
+  Last 10 games: 20%<br>
+  Last 5 games: 10%<br>
+  Adjusted for sample size.<br>
+  Final score: <strong>${pct(s.score)}</strong>
+</p>
 
         <p class="muted">
           A multi-goal game receives no extra
