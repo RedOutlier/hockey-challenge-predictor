@@ -275,17 +275,16 @@ footer {
   <p>🔵 Season scoring frequency: 50%</p>
   <p>🟢 Last 20 games: 20% | Last 10 games: 20% | Last 5 games: 10%</p>
   <p class="muted">
-    These are initial experimental weights.
+    Scoring frequency contributes 85% of the final ranking, with recent shots (8%), ice time (4%) and power-play scoring frequency (3%) contributing the remainder when detailed game data is available. These weights are experimental.
     The ranking score is not a calibrated probability.
-    Opponent strength, ice time and power-play data
-    will be added after the live data connection.
+    Opponent defensive strength is not yet included.
   </p>
 </section>
 
 <footer>
   🏒 RedOutlier Hockey Analytics<br>
   Independent hockey prediction project<br>
-  Version 1.0 • Manual data entry
+  Version 2.0 • Automatic NHL data
 </footer>
 
 </main>
@@ -331,9 +330,34 @@ function calculate(player) {
     recent * 0.20 +
     last5 * 0.10;
 
-  const score =
-    rawScore * reliability +
-    0.10 * (1 - reliability);
+  const games = (player.games || []).slice(-10);
+
+const average = fn => games.length
+  ? games.reduce((sum, g) => sum + fn(g), 0) / games.length
+  : 0;
+
+const shots = average(g => Number(g.shots) || 0);
+
+const iceTime = average(g => {
+  const parts = String(g.iceTime || "0:0").split(":");
+  return (Number(parts[0]) || 0) +
+    (Number(parts[1]) || 0) / 60;
+});
+
+const powerPlay = average(g =>
+  Number(g.powerPlayGoals) > 0 ? 1 : 0
+);
+
+const baseScore =
+  rawScore * reliability +
+  0.10 * (1 - reliability);
+
+const score = games.length
+  ? baseScore * 0.85 +
+    Math.min(shots / 5, 1) * 0.08 +
+    Math.min(iceTime / 25, 1) * 0.04 +
+    powerPlay * 0.03
+  : baseScore;
 
   return {
     season,
@@ -682,7 +706,7 @@ async function loadDailyPicks() {
           name: candidate.name,
           team: candidate.team,
           group: group,
-          logs: analyzed.logs,
+          logs: analyzed.logs, games: match.games,
           demo: false
         });
       }
