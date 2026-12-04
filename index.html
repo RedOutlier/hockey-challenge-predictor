@@ -607,5 +607,101 @@ async function connectNHL() {
 
 connectNHL();
 </script>
+<script>
+async function loadDailyPicks() {
+  const status = document.createElement("div");
+  status.style.cssText =
+    "padding:15px;text-align:center;color:#65c7ff";
+  document.getElementById("recommendations").before(status);
+  status.textContent = "Loading today's eligible players...";
+
+  try {
+    const today = new Intl.DateTimeFormat("en-CA", {
+      timeZone: "America/Toronto",
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit"
+    }).format(new Date());
+
+    const response = await fetch(
+      "./daily-picks.json?t=" + Date.now(),
+      { cache: "no-store" }
+    );
+
+    if (!response.ok) {
+      throw new Error("Daily selections unavailable.");
+    }
+
+    const daily = await response.json();
+
+    if (daily.date !== today) {
+      throw new Error("Today's selections have not been updated.");
+    }
+
+    const stats = await NHLData.load();
+
+    const lookup = new Map(
+      stats.players.map(p => [String(p.id), p])
+    );
+
+    const automaticPlayers = [];
+    const missing = [];
+
+    for (const group of [1, 2, 3]) {
+      for (const candidate of daily.picks[group] || []) {
+        const match = lookup.get(
+          String(candidate.player_id)
+        );
+
+        if (!match || !match.games?.length) {
+          missing.push(candidate.name);
+          continue;
+        }
+
+        const analyzed = NHLData.analyze(match);
+
+        automaticPlayers.push({
+          id: String(candidate.player_id),
+          name: candidate.name,
+          team: candidate.team,
+          group: group,
+          logs: analyzed.logs,
+          demo: false
+        });
+      }
+    }
+
+    if (![1, 2, 3].every(group =>
+      automaticPlayers.some(p => p.group === group)
+    )) {
+      throw new Error("Incomplete daily player statistics.");
+    }
+
+    players = automaticPlayers;
+    render();
+
+    status.textContent =
+      "Automatic daily rankings: " +
+      automaticPlayers.length +
+      " eligible players | " + daily.date +
+      " | NHL stats updated: " +
+      (stats.updated || "Unknown");
+
+    if (missing.length) {
+      status.textContent +=
+        " | Missing statistics: " + missing.join(", ");
+    }
+
+  } catch (error) {
+    players = [];
+    render();
+    status.textContent =
+      "Automatic rankings unavailable: " + error.message;
+    status.style.color = "#ff6577";
+  }
+}
+
+loadDailyPicks();
+</script>
 </body>
 </html>
