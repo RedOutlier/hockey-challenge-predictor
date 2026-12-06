@@ -1,0 +1,10 @@
+{
+  "name": "Goals for Donuts",
+  "short_name": "Goals for Donuts",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#b91c1c",
+  "orientation": "portrait"
+}
