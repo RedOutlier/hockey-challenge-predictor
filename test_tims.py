@@ -81,7 +81,10 @@ for category, players in picks.items():
     print(f"Pick #{category}: {len(players)} players")
     for player in players:
         print(player["name"])
-
+print("\n--- DIAGNOSTICS ---")
+print("Today's date:", today)
+print("Total nodes:", len(data.get("nodes", [])))
+print("Pick counts:", {k: len(v) for k, v in picks.items()})
 if not all(picks.values()):
     raise RuntimeError("Today's three categories are not fully available.")
 
