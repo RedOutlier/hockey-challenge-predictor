@@ -3,248 +3,74 @@
   "picks": {
     "1": [
       {
-        "name": "Jack Hughes",
-        "player_id": 8481559,
-        "team": "NJD",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
         "name": "Macklin Celebrini",
         "player_id": 8484801,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Jason Robertson",
-        "player_id": 8480027,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Auston Matthews",
-        "player_id": 8479318,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Mikko Rantanen",
-        "player_id": 8478420,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Nico Hischier",
-        "player_id": 8480002,
-        "team": "NJD",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Wyatt Johnston",
-        "player_id": 8482740,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Artemi Panarin",
         "player_id": 8478550,
         "team": "LAK",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "William Nylander",
-        "player_id": 8477939,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Ivar Stenberg",
         "player_id": 8486103,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Adrian Kempe",
         "player_id": 8477960,
         "team": "LAK",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Alex Laferriere",
         "player_id": 8482155,
         "team": "LAK",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       }
     ],
     "2": [
       {
-        "name": "Connor Brown",
-        "player_id": 8477015,
-        "team": "NJD",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Lucas Raymond",
-        "player_id": 8482078,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Timo Meier",
-        "player_id": 8478414,
-        "team": "NJD",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Emmitt Finnie",
-        "player_id": 8484471,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Roope Hintz",
-        "player_id": 8478449,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Easton Cowan",
-        "player_id": 8484158,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Viktor Arvidsson",
-        "player_id": 8478042,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Alex DeBrincat",
-        "player_id": 8479337,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Miro Heiskanen",
-        "player_id": 8480036,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Arttu Hyry",
-        "player_id": 8484938,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "John Tavares",
-        "player_id": 8475166,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "name": "Quinton Byfield",
+        "player_id": 8482124,
+        "team": "LAK",
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Collin Graf",
         "player_id": 8484911,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Darren Raddysh",
-        "player_id": 8478178,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Kirby Dach",
-        "player_id": 8481523,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Moritz Seider",
-        "player_id": 8481542,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       }
     ],
     "3": [
       {
-        "name": "Colton Sissons",
-        "player_id": 8476925,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Justin Faulk",
-        "player_id": 8475753,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Joel Kiviranta",
-        "player_id": 8481641,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Morgan Rielly",
-        "player_id": 8476853,
-        "team": "TOR",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
         "name": "Jacob Trouba",
         "player_id": 8476885,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Keegan Kolesar",
-        "player_id": 8478434,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Drew Doughty",
         "player_id": 8474563,
         "team": "LAK",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Carter Mazur",
-        "player_id": 8482802,
-        "team": "DET",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Sam Steel",
-        "player_id": 8479351,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Ty Dellandrea",
         "player_id": 8480848,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Esa Lindell",
-        "player_id": 8476902,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       },
       {
         "name": "Barclay Goodrow",
         "player_id": 8476624,
         "team": "SJS",
-        "round_time": "2026-12-09T19:00:00.000Z"
-      },
-      {
-        "name": "Oskar Back",
-        "player_id": 8480840,
-        "team": "DAL",
-        "round_time": "2026-12-09T19:00:00.000Z"
+        "round_time": "2026-12-09T21:30:00.000Z"
       }
     ]
   }
