@@ -3,7 +3,7 @@ name: Test Tim Hortons Data
 on:
   workflow_dispatch:
   schedule:
-   - cron: '0 11 * * *'
+    - cron: '17 10-12 * * *'
 permissions:
   contents: write
 
