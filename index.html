@@ -749,5 +749,194 @@ async function loadDailyPicks() {
 
 loadDailyPicks();
 </script>
+
+<script>
+(() => {
+  const repo = "RedOutlier/hockey-challenge-predictor";
+  const raw = "https://raw.githubusercontent.com/" + repo + "/";
+  const api = "https://api.github.com/repos/" + repo;
+  const snapshots = new Map();
+
+  const panel = document.createElement("section");
+  panel.className = "panel";
+  panel.innerHTML = `
+    <button id="historyButton" style="width:100%;margin:0">
+      📅 Pick History
+    </button>
+    <div id="historyPanel" hidden>
+      <h2>🏒 Historical Top Picks</h2>
+      <p class="muted">
+        Historical recommendations reconstructed using
+        our current scoring algorithm.
+      </p>
+      <label for="historyDate">Select a previous date</label>
+      <select id="historyDate"></select>
+      <p id="historyStatus" class="muted"></p>
+      <div id="historyResults"></div>
+    </div>
+  `;
+
+  document.getElementById("recommendations")
+    .closest("section").after(panel);
+
+  const button = document.getElementById("historyButton");
+  const content = document.getElementById("historyPanel");
+  const select = document.getElementById("historyDate");
+  const status = document.getElementById("historyStatus");
+  const results = document.getElementById("historyResults");
+
+  let loaded = false;
+  let loading = false;
+
+  async function getJSON(url) {
+    const response = await fetch(url);
+    if (!response.ok) {
+      throw new Error("Data unavailable (" + response.status + ")");
+    }
+    return response.json();
+  }
+
+  async function loadHistory() {
+    if (loading) return;
+    loading = true;
+    select.disabled = true;
+    status.textContent = "Finding previous hockey selections...";
+
+    try {
+      const commits = await getJSON(
+        api + "/commits?path=daily-picks.json&per_page=30"
+      );
+
+      const versions = await Promise.allSettled(
+        commits.map(async commit => ({
+          sha: commit.sha,
+          daily: await getJSON(
+            raw + commit.sha + "/daily-picks.json"
+          )
+        }))
+      );
+
+      for (const version of versions) {
+        if (version.status !== "fulfilled") continue;
+        const item = version.value;
+
+        if (item.daily.date && item.daily.picks &&
+            !snapshots.has(item.daily.date)) {
+          snapshots.set(item.daily.date, item);
+        }
+      }
+
+      const dates = [...snapshots.keys()].sort().reverse();
+
+      if (!dates.length) {
+        throw new Error("No historical selections found.");
+      }
+
+      select.replaceChildren();
+
+      for (const date of dates) {
+        const option = document.createElement("option");
+        option.value = date;
+        option.textContent = date;
+        select.appendChild(option);
+      }
+
+      loaded = true;
+      await showHistory();
+
+    } catch (error) {
+      status.textContent = "History unavailable: " + error.message;
+    } finally {
+      loading = false;
+      select.disabled = false;
+    }
+  }
+
+  async function showHistory() {
+    const date = select.value;
+    const snapshot = snapshots.get(date);
+    if (!snapshot) return;
+
+    select.disabled = true;
+    results.innerHTML = "";
+    status.textContent = "Reconstructing picks for " + date + "...";
+
+    try {
+      const stats = await getJSON(
+        raw + snapshot.sha + "/nhl-stats.json"
+      );
+
+      const lookup = new Map(
+        stats.players.map(p => [String(p.id), p])
+      );
+
+      let html = "";
+      let missing = 0;
+
+      for (const group of [1, 2, 3]) {
+        const ranked = [];
+
+        for (const candidate of snapshot.daily.picks[group] || []) {
+          const match = lookup.get(String(candidate.player_id));
+
+          const games = (match?.games || [])
+            .filter(g => g.date && g.date < date)
+            .sort((a, b) => a.date.localeCompare(b.date));
+
+          if (!games.length) {
+            missing++;
+            continue;
+          }
+
+          ranked.push({
+            id: String(candidate.player_id),
+            name: candidate.name,
+            team: candidate.team,
+            group,
+            games,
+            logs: games.map(g => Number(g.goals) || 0),
+            demo: false
+          });
+        }
+
+        ranked.sort((a, b) =>
+          calculate(b).score - calculate(a).score ||
+          b.logs.length - a.logs.length
+        );
+
+        html += ranked.length
+          ? playerCard(ranked[0], true)
+          : `<p class="muted">Pick #${group}: No historical data.</p>`;
+      }
+
+      results.innerHTML = html;
+      status.textContent =
+        "Reconstructed recommendations for " + date +
+        (missing ? " | Missing candidate statistics: " + missing : "");
+
+    } catch (error) {
+      status.textContent =
+        "Historical statistics unavailable: " + error.message;
+    } finally {
+      select.disabled = false;
+    }
+  }
+
+  button.addEventListener("click", () => {
+    content.hidden = !content.hidden;
+
+    button.textContent = content.hidden
+      ? "📅 Pick History"
+      : "📅 Hide Pick History";
+
+    if (!content.hidden && !loaded) {
+      loadHistory();
+    }
+  });
+
+  select.addEventListener("change", showHistory);
+})();
+</script>
+
 </body>
 </html>
