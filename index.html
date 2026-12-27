@@ -972,5 +972,126 @@ loadDailyPicks();
 })();
 </script>
 
+<script>
+(() => {
+  const panel = document.createElement("section");
+  panel.className = "panel";
+
+  panel.innerHTML = `
+    <button id="availabilityButton"
+      style="width:100%;margin:0">
+      🚑 Player Availability
+    </button>
+    <div id="availabilityList" hidden></div>
+  `;
+
+  const anchor = document.getElementById("historyButton")
+    ?.closest("section") ||
+    document.getElementById("recommendations")
+    .closest("section");
+
+  anchor.after(panel);
+
+  const button = document.getElementById("availabilityButton");
+  const list = document.getElementById("availabilityList");
+
+  button.addEventListener("click", async () => {
+    list.hidden = !list.hidden;
+
+    button.textContent = list.hidden
+      ? "🚑 Player Availability"
+      : "🚑 Hide Player Availability";
+
+    if (list.hidden) return;
+
+    list.textContent = "Loading injury report...";
+
+    try {
+      const response = await fetch(
+        "./nhl-injuries.json?t=" + Date.now(),
+        { cache: "no-store" }
+      );
+
+      if (!response.ok) {
+        throw new Error("Injury report unavailable");
+      }
+
+      const data = await response.json();
+
+      const outStatuses = [
+        "out", "injured reserve", "ir",
+        "long-term injured reserve", "ltir",
+        "out for season", "suspended"
+      ];
+
+      const isOut = p => outStatuses.includes(
+        String(p.status).toLowerCase().trim()
+      );
+
+      const groups = [
+        {
+          title: "🔴 Out / Injured Reserve",
+          color: "#ff6577",
+          players: data.players.filter(isOut)
+        },
+        {
+          title: "🟡 Day-to-Day / Other Injury Concerns",
+          color: "#ffce69",
+          players: data.players.filter(p => !isOut(p))
+        }
+      ];
+
+      const age = Date.now() - Date.parse(data.updated);
+      const stale = !Number.isFinite(age) ||
+        age < 0 || age > 16 * 60 * 60 * 1000;
+
+      list.innerHTML = `
+        <p class="muted">
+          ESPN NHL injury report — ${data.players.length} players<br>
+          Retrieved: ${escapeHTML(
+            new Date(data.updated).toLocaleString(
+              "en-CA", {timeZone:"America/Toronto"}
+            )
+          )} ET
+        </p>
+        ${stale ? '<p style="color:#ff6577">Warning: Report outdated.</p>' : ""}
+        <p class="muted">
+          Injury status does not confirm tonight's lineup.
+        </p>
+      `;
+
+      for (const group of groups) {
+        list.innerHTML += `
+          <h3 style="color:${group.color}">
+            ${group.title} (${group.players.length})
+          </h3>
+        `;
+
+        group.players.sort((a,b) =>
+          a.name.localeCompare(b.name)
+        );
+
+        for (const p of group.players) {
+          list.innerHTML += `
+            <details class="player">
+              <summary style="color:${group.color}">
+                ${escapeHTML(p.name)} —
+                ${escapeHTML(p.status)}
+              </summary>
+              <p>${escapeHTML(p.team || "")}</p>
+              <p class="muted">
+                ${escapeHTML(p.description || p.details || "")}
+              </p>
+            </details>
+          `;
+        }
+      }
+    } catch (error) {
+      list.textContent = "Unable to load injury report.";
+    }
+  });
+})();
+</script>
+
 </body>
 </html>
