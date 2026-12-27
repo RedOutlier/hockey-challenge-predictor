@@ -1,8 +1,8 @@
 {
   "source": "ESPN",
-  "updated": "2026-12-27T15:18:47.427256+00:00",
-  "source_timestamp": "2026-12-27T15:18:38Z",
-  "playerCount": 117,
+  "updated": "2026-12-27T20:29:35.467735+00:00",
+  "source_timestamp": "2026-12-27T20:29:28Z",
+  "playerCount": 118,
   "players": [
     {
       "name": "Troy Terry",
@@ -69,6 +69,14 @@
       "details": "The loss of Lindholm is devastating for Boston, as the veteran center was putting together his best season with the Bruins. Prior to going down, the 31-year-old forward had posted 11 goals, 22 points, a plus-3 rating, 52 shots on net, 16 hits and 11 blocked shots over 26 outings this season. In his absence, Matthew Poitras should see an elevated role in one of Boston's two middle-six center spots. Given his current timeline, Lindholm should have a chance to return prior to the end of the 2026-27 regular season."
     },
     {
+      "name": "Josh Norris",
+      "team": "Buffalo Sabres",
+      "status": "Out",
+      "date": "2026-12-27T18:17Z",
+      "description": "out",
+      "details": "out"
+    },
+    {
       "name": "Ukko-Pekka Luukkonen",
       "team": "Buffalo Sabres",
       "status": "Day-To-Day",
@@ -81,14 +89,6 @@
       "team": "Buffalo Sabres",
       "status": "Day-To-Day",
       "date": "2026-12-27T14:19Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
-    },
-    {
-      "name": "Josh Norris",
-      "team": "Buffalo Sabres",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T02:55Z",
       "description": "day-to-day",
       "details": "day-to-day"
     },
@@ -213,6 +213,22 @@
       "details": "out"
     },
     {
+      "name": "Casey DeSmith",
+      "team": "Dallas Stars",
+      "status": "Out",
+      "date": "2026-12-27T17:46Z",
+      "description": "DeSmith (personal) Robert Tiffin of NHL.com in Sunday's road clash against the Canadiens and is expected to miss the Stars' two-game road trip, per Robert Tiffin.",
+      "details": "DeSmith will be dealing with a family matter Sunday. According to Tiffin, everything is thankfully alright, so DeSmith's absence could be a short-term one. The 35-year-old netminder has compiled a 3-5-1 record, a 3.16 GAA and an .873 save percentage across 10 games this season. In his absence, Brandon Halverson will serve as the backup netminder to Jake Oettinger to start the team's two-game road trip."
+    },
+    {
+      "name": "Jason Robertson",
+      "team": "Dallas Stars",
+      "status": "Injured Reserve",
+      "date": "2026-12-27T15:26Z",
+      "description": "Robertson (lower body) was placed on injured reserve Sunday.",
+      "details": "Robertson is week-to-week after getting injured in Tuesday's 5-2 win over Calgary. He has generated 19 goals, 45 points, 124 shots on net, 13 blocked shots and 33 hits in 36 appearances this season."
+    },
+    {
       "name": "Tyler Seguin",
       "team": "Dallas Stars",
       "status": "Injured Reserve",
@@ -227,14 +243,6 @@
       "date": "2026-12-26T17:39Z",
       "description": "Rantanen (hand) had surgery and will miss the next 4-6 weeks, per Stars radio analyst Bruce LeVine on Saturday.",
       "details": "Head coach Glen Gulutzan revealed that Rantanen's procedure was similar to the one Oskar Back underwent to repair a broken finger this season. Back's timeline was set for 4-6 weeks, and Rantanen's recovery will be the same. The 30-year-old Rantanen has already missed the last two games after suffering a hand injury against Winnipeg on Dec. 19. He has recorded 17 goals, 42 points, 75 shots on net, 13 blocked shots and 34 hits in 34 appearances this season."
-    },
-    {
-      "name": "Jason Robertson",
-      "team": "Dallas Stars",
-      "status": "Out",
-      "date": "2026-12-26T17:33Z",
-      "description": "Robertson (lower body) is expected to miss at least the next few weeks, Stars radio analyst Bruce LeVine reports Saturday.",
-      "details": "Robertson exited Tuesday's 5-2 win over Calgary due to the injury. He scored a goal before sustaining the injury to extend his point streak to nine games, but that run will come to an end when Dallas faces Montreal on Sunday. He has 19 goals and 45 points in 36 appearances this season. Dallas is also missing Mikko Rantanen (hand), Matt Duchene (abdomen) and Tyler Seguin (lower body), so Dallas' forward group is in a rough state. While the Stars rank 10th in goals per game with 3.36 this season, Dallas is likely to be far less effective offensively in the short term due to injuries."
     },
     {
       "name": "Radek Faksa",
@@ -317,14 +325,6 @@
       "details": "The Oilers recalled Isaac Howard from AHL Bakersfield in a corresponding move. Hallander is week-to-week after suffering an MCL sprain in Tuesday's 5-3 loss to Vegas. He has contributed two goals, two assists, 19 shots on net and 22 hits in 17 appearances between Edmonton and Pittsburgh this season."
     },
     {
-      "name": "Sandis Vilmanis",
-      "team": "Florida Panthers",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T14:19Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
-    },
-    {
       "name": "Jonah Gadjovich",
       "team": "Florida Panthers",
       "status": "Injured Reserve",
@@ -341,12 +341,20 @@
       "details": "Kuemper exited Thursday's game against Pittsburgh because of the injury. He's 11-8-1 with a 3.17 GAA and an .888 save percentage in 21 appearances in 2026-27. Carter George was called up from AHL Ontario in a corresponding move, and George will likely serve as Anton Forsberg's understudy while Kuemper is unavailable."
     },
     {
-      "name": "Zach Bogosian",
+      "name": "Marcus Foligno",
       "team": "Minnesota Wild",
       "status": "Day-To-Day",
-      "date": "2026-12-27T01:32Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "date": "2026-12-27T19:07Z",
+      "description": "Foligno (undisclosed) is considered questionable for Monday's home clash against the Golden Knights, per Joe Smith of The Athletic.",
+      "details": "Smith reported that Foligno's injury is not related to his fight Saturday, but the veteran forward appears to be in jeopardy of missing Monday's game. When healthy this season, the 35-year-old Foligno has posted two goals, five points, 25 shots on net and 89 hits over 26 games this season. If he's unable to play Monday, Rieger Lorenz was called up from AHL Iowa on Sunday and could enter the lineup."
+    },
+    {
+      "name": "Zach Bogosian",
+      "team": "Minnesota Wild",
+      "status": "Out",
+      "date": "2026-12-27T18:56Z",
+      "description": "Bogosian (lower body) won't play against Vegas on Monday, Joe Smith of The Athletic reports.",
+      "details": "Bogosian will miss at least one game after getting hurt in Saturday's 3-2 loss to Winnipeg, but it's unclear when he will be ready to return. He has chipped in three goals, eight points, 35 shots on net, 25 blocked shots and 47 hits in 39 appearances this season. Matt Kiersted will replace Bogosian in Minnesota's lineup against the Golden Knights on Monday."
     },
     {
       "name": "Yakov Trenin",
@@ -357,28 +365,28 @@
       "details": "Based on Trenin's new timetable, the 29-year-old might be on the shelf until late February, even in a best-case scenario. He has five assists, 10 PIM and 131 hits in 30 appearances in 2026-27. Tyler Pitlick might play regularly during Trenin's absence."
     },
     {
+      "name": "Dylan Larkin",
+      "team": "Montreal Canadiens",
+      "status": "Injured Reserve",
+      "date": "2026-12-27T18:51Z",
+      "description": "Larkin (lower body) was placed on injured reserve Sunday, per the NHL media site.",
+      "details": "Larkin is out indefinitely after being injured late in the third period against Toronto on Saturday. He crashed into the end boards and needed help to the dressing room. Larkin is still being evaluated to determine his recovery timeline. He has produced eight goals and 19 points in 25 appearances between Montreal and Detroit this season."
+    },
+    {
       "name": "Ivan Demidov",
       "team": "Montreal Canadiens",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T14:19Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-27T16:40Z",
+      "description": "out",
+      "details": "out"
     },
     {
       "name": "Juraj Slafkovsky",
       "team": "Montreal Canadiens",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T03:47Z",
-      "description": "Slafkovsky (lower body) is unlikely to be in the lineup Sunday versus the Stars, Eric Engels of Sportsnet reports.",
-      "details": "Slafkovsky and Dylan Larkin (undisclosed) are both doubtful for Sunday, which leaves a lot of questions about how the Canadiens will fill out their lineup against Dallas. Owen Beck is likely to enter the lineup, but the Canadiens probably also need to make a roster move."
-    },
-    {
-      "name": "Dylan Larkin",
-      "team": "Montreal Canadiens",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T03:43Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-27T16:30Z",
+      "description": "out",
+      "details": "out"
     },
     {
       "name": "Kaiden Guhle",
@@ -549,20 +557,20 @@
       "details": "ir"
     },
     {
-      "name": "Dan Vladar",
-      "team": "Philadelphia Flyers",
-      "status": "Injured Reserve",
-      "date": "2026-12-07T16:44Z",
-      "description": "Vladar (lower body) is expected to be out of action for 3-4 weeks, Kevin Kurz of The Athletic reports Monday.",
-      "details": "Vladar has already been placed on injured reserve, but he will now be out at least through the Christmas break. In 15 games this year, the 29-year-old netminder has posted a 5-6-4 record, 3.19 GAA and .877 save percentage. With Vladar on the shelf, Joseph Woll figures to see the bulk of the workload moving forward with Aleksei Kolosov serving as the No. 2 option."
-    },
-    {
       "name": "Nikita Grebenkin",
       "team": "Philadelphia Flyers",
       "status": "Injured Reserve",
       "date": "2026-10-10T16:58Z",
       "description": "Grebenkin (back) underwent successful surgery and is expected to miss at least four months.",
       "details": "Grebenkin's upper-body injury has been revealed to be an issue with his back, which he has successfully had repaired. The 23-year-old winger is expected to miss the majority of the 2026-27 campaign, but his current timeline for return, barring any setbacks, projects him back sometime after the All-Star break in mid-February. When he does return, Grebenkin will look to build off a positive rookie campaign, where he compiled four goals, 14 points, 32 shots on net, 86 hits and 17 blocked shots across 55 regular-season outings in 2025-26."
+    },
+    {
+      "name": "Connor Dewar",
+      "team": "Pittsburgh Penguins",
+      "status": "Day-To-Day",
+      "date": "2026-12-27T16:48Z",
+      "description": "day-to-day",
+      "details": "day-to-day"
     },
     {
       "name": "Evgeni Malkin",
@@ -663,10 +671,10 @@
     {
       "name": "Ryker Evans",
       "team": "Seattle Kraken",
-      "status": "Day-To-Day",
-      "date": "2026-12-23T03:54Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "status": "Injured Reserve",
+      "date": "2026-12-27T19:07Z",
+      "description": "Evans (upper body) was placed on injured reserve Sunday.",
+      "details": "Evans is considered week-to-week after sustaining an injury in Tuesday's 5-2 loss to San Jose. He has contributed five goals, 12 points, 32 shots on net, 58 blocked shots and 52 hits in 36 appearances this season. Based on Sunday's practice, Ville Ottavainen is expected to replace Evans in Tuesday's lineup against Philadelphia."
     },
     {
       "name": "Mackie Samoskevich",
@@ -789,20 +797,28 @@
       "details": "ir"
     },
     {
+      "name": "Cole Reinhardt",
+      "team": "Vancouver Canucks",
+      "status": "Out",
+      "date": "2026-12-27T17:39Z",
+      "description": "Reinhardt (abdomen) underwent a successful appendectomy Saturday and is expected to miss a couple weeks, Rick Dhaliwal of CHEK reports Sunday.",
+      "details": "Reinhardt underwent his unexpected appendectomy in Calgary on Saturday and will miss a period of time. Prior to the surgery, the 26-year-old winger posted an assist, eight shots on net and 34 hits across 11 games this season. In his absence, Trey Fix-Wolansky was called up Sunday to serve as a depth option in Vancouver for the time being."
+    },
+    {
+      "name": "Elias Pettersson",
+      "team": "Vancouver Canucks",
+      "status": "Injured Reserve",
+      "date": "2026-12-27T17:16Z",
+      "description": "Pettersson (upper body) was placed on injured reserve Sunday.",
+      "details": "In a corresponding move, Vancouver recalled Trey Fix-Wolansky from AHL Abbotsford on an emergency basis. Pettersson is week-to-week and has no timeline for his return. He has already missed the last three outings and has appeared in only three of Vancouver's past 16 games. Pettersson has seven goals, 25 points, 34 shots on net, 34 blocked shots and 43 hits in 27 appearances this season."
+    },
+    {
       "name": "Arshdeep Bains",
       "team": "Vancouver Canucks",
       "status": "Day-To-Day",
       "date": "2026-12-27T05:12Z",
       "description": "day-to-day",
       "details": "day-to-day"
-    },
-    {
-      "name": "Elias Pettersson",
-      "team": "Vancouver Canucks",
-      "status": "Out",
-      "date": "2026-12-22T05:11Z",
-      "description": "Head coach Manny Malhotra said Monday that Pettersson (upper body) has no timeline for a return to the lineup and is week-to-week, Farhan Lalji of TSN reports.",
-      "details": "Pettersson was hurt Wednesday against Anaheim after a collision with Paul Cotter. Marco Rossi scored an empty-net goal and had a power-play assist in Monday's 5-1 win over the Mammoth, so he should continue to handle the No. 1 center role while Pettersson is sidelined."
     },
     {
       "name": "Jake DeBrusk",
@@ -899,14 +915,6 @@
       "date": "2026-11-30T15:11Z",
       "description": "Chychrun (upper body) was placed on injured reserve Monday.",
       "details": "Washington recalled Justin Holl from AHL Hershey on Monday in a corresponding move. Chychrun will miss at least the next three games, starting with Tuesday's matchup against Vancouver, but it's unclear when he will be available to return. He suffered an upper-body injury in Saturday's 4-1 win over St. Louis. The 28-year-old blueliner has amassed three goals, 16 points, 72 shots on net, 40 blocked shots and 15 hits in 24 appearances this season. With Chychrun unavailable, Cole Hutson could get an extended look on the Capitals' top power-play unit."
-    },
-    {
-      "name": "Cole Koepke",
-      "team": "Winnipeg Jets",
-      "status": "Day-To-Day",
-      "date": "2026-12-27T14:19Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
     },
     {
       "name": "Nico Daws",
