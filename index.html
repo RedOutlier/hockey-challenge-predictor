@@ -433,6 +433,16 @@ function addPlayer() {
 
 function playerCard(player, top) {
   const s = calculate(player);
+const injury = player.injury;
+const injuryHTML = injury && injury.level !== "clear"
+  ? `<p style="font-weight:bold;color:${
+      injury.level === "out" ? "#ff6577" :
+      injury.level === "warning" ? "#ffce69" :
+      "#a7b9d1"
+    }">${escapeHTML(injury.label)}<br>
+    <small>${escapeHTML(injury.description)}</small></p>`
+  : "";
+
 
   const games = s.recentLogs.map(g =>
     `<span class="game ${g > 0 ? "goal" : "no-goal"}"
@@ -462,7 +472,8 @@ function playerCard(player, top) {
         </div>
       </div>
 
-      <div class="bar">
+     ${injuryHTML}
+<div class="bar">
         <div class="fill"
           style="width:${s.score*100}%"></div>
       </div>
@@ -528,9 +539,13 @@ function render() {
         || b.logs.length - a.logs.length
       );
 
-    if (ranked.length) {
+  const eligible = ranked.filter(
+  p => p.injury?.level !== "out"
+);
+
+if (eligible.length) {
       groupsFilled++;
-      topHTML += playerCard(ranked[0], true);
+     topHTML += playerCard(eligible[0], true);
     } else {
       topHTML += `
         <div class="player">
@@ -602,6 +617,7 @@ render();
 </script>
 
 <script src="nhl-data.js"></script>
+<script src="injury-data.js"></script>
 <script>
 async function connectNHL() {
   const status = document.createElement("div");
@@ -685,6 +701,7 @@ async function loadDailyPicks() {
     }
 
     const stats = await NHLData.load();
+await InjuryData.load();
 
     const lookup = new Map(
       stats.players.map(p => [String(p.id), p])
@@ -723,7 +740,10 @@ async function loadDailyPicks() {
       throw new Error("Incomplete daily player statistics.");
     }
 
-    players = automaticPlayers;
+    players = automaticPlayers.map(player => ({
+  ...player,
+  injury: InjuryData.check(player.name)
+}));
     render();
 
     status.textContent =
@@ -731,7 +751,21 @@ async function loadDailyPicks() {
       automaticPlayers.length +
       " eligible players | " + daily.date +
       " | NHL stats updated: " +
-      (stats.updated || "Unknown");
+    (stats.updated || "Unknown");
+
+status.textContent += InjuryData.isAvailable()
+  ? " | Injury report retrieved: " +
+    new Date(InjuryData.getUpdated()).toLocaleString(
+      "en-CA", { timeZone: "America/Toronto" }
+    ) + " ET"
+  : " | WARNING: Injury information unavailable or outdated";
+
+status.textContent += InjuryData.isAvailable()
+  ? " | Injury report retrieved: " +
+    new Date(InjuryData.getUpdated()).toLocaleString(
+      "en-CA", { timeZone: "America/Toronto" }
+    ) + " ET"
+  : " | WARNING: Injury information unavailable or outdated";
 
     if (missing.length) {
       status.textContent +=
