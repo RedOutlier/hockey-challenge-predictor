@@ -972,6 +972,7 @@ loadDailyPicks();
 })();
 </script>
 
+
 <script>
 (() => {
   const panel = document.createElement("section");
@@ -995,6 +996,40 @@ loadDailyPicks();
   const button = document.getElementById("availabilityButton");
   const list = document.getElementById("availabilityList");
 
+  const normalize = name => String(name || "")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
+
+  const outStatuses = [
+    "out", "injured reserve", "ir",
+    "long-term injured reserve", "ltir",
+    "out for season", "suspended"
+  ];
+
+  const isOut = p => outStatuses.includes(
+    String(p.status).toLowerCase().trim()
+  );
+
+  function playerRow(p) {
+    const color = isOut(p) ? "#ff6577" : "#ffce69";
+    const symbol = isOut(p) ? "🔴" : "🟡";
+
+    return `
+      <details class="player">
+        <summary style="color:${color}">
+          ${symbol} ${escapeHTML(p.name)} —
+          ${escapeHTML(p.status || "Unknown")}
+        </summary>
+        <p>${escapeHTML(p.team || "")}</p>
+        <p class="muted">
+          ${escapeHTML(p.description || p.details || "")}
+        </p>
+      </details>
+    `;
+  }
+
   button.addEventListener("click", async () => {
     list.hidden = !list.hidden;
 
@@ -1004,12 +1039,12 @@ loadDailyPicks();
 
     if (list.hidden) return;
 
-    list.textContent = "Loading injury report...";
+    list.textContent = "Loading player availability...";
 
     try {
       const response = await fetch(
         "./nhl-injuries.json?t=" + Date.now(),
-        { cache: "no-store" }
+        {cache:"no-store"}
       );
 
       if (!response.ok) {
@@ -1018,74 +1053,133 @@ loadDailyPicks();
 
       const data = await response.json();
 
-      const outStatuses = [
-        "out", "injured reserve", "ir",
-        "long-term injured reserve", "ltir",
-        "out for season", "suspended"
-      ];
+      if (!Array.isArray(data.players)) {
+        throw new Error("Invalid injury report");
+      }
 
-      const isOut = p => outStatuses.includes(
-        String(p.status).toLowerCase().trim()
-      );
+      const today = new Intl.DateTimeFormat("en-CA", {
+        timeZone:"America/Toronto",
+        year:"numeric",
+        month:"2-digit",
+        day:"2-digit"
+      }).format(new Date());
 
-      const groups = [
-        {
-          title: "🔴 Out / Injured Reserve",
-          color: "#ff6577",
-          players: data.players.filter(isOut)
-        },
-        {
-          title: "🟡 Day-to-Day / Other Injury Concerns",
-          color: "#ffce69",
-          players: data.players.filter(p => !isOut(p))
+      let challengePlayers = [];
+      let dailyAvailable = false;
+
+      try {
+        const dailyResponse = await fetch(
+          "./daily-picks.json?t=" + Date.now(),
+          {cache:"no-store"}
+        );
+
+        if (!dailyResponse.ok) {
+          throw new Error("Daily picks unavailable");
         }
-      ];
+
+        const daily = await dailyResponse.json();
+
+        if (daily.date === today &&
+            daily.picks &&
+            [1,2,3].every(g =>
+              Array.isArray(daily.picks[g]) &&
+              daily.picks[g].length > 0
+            )) {
+
+          const names = new Set(
+            [1,2,3].flatMap(g =>
+              daily.picks[g].map(p => normalize(p.name))
+            )
+          );
+
+          challengePlayers = data.players.filter(
+            p => names.has(normalize(p.name))
+          );
+
+          dailyAvailable = true;
+        }
+      } catch (error) {
+        console.warn("Daily availability:", error.message);
+      }
 
       const age = Date.now() - Date.parse(data.updated);
       const stale = !Number.isFinite(age) ||
         age < 0 || age > 16 * 60 * 60 * 1000;
 
+      const updated = new Date(data.updated)
+        .toLocaleString("en-CA", {
+          timeZone:"America/Toronto"
+        });
+
+      const out = challengePlayers.filter(isOut);
+      const questionable = challengePlayers.filter(p => !isOut(p));
+
+      const teams = [...new Set(
+        data.players.map(p => p.team || "Unknown team")
+      )].sort();
+
       list.innerHTML = `
         <p class="muted">
-          ESPN NHL injury report — ${data.players.length} players<br>
-          Retrieved: ${escapeHTML(
-            new Date(data.updated).toLocaleString(
-              "en-CA", {timeZone:"America/Toronto"}
-            )
-          )} ET
+          Source: ESPN NHL injury report<br>
+          Retrieved: ${escapeHTML(updated)} ET
         </p>
-        ${stale ? '<p style="color:#ff6577">Warning: Report outdated.</p>' : ""}
+
+        ${stale
+          ? '<p style="color:#ff6577">Warning: Injury report outdated.</p>'
+          : ""}
+
         <p class="muted">
-          Injury status does not confirm tonight's lineup.
+          Injury reports do not confirm game-day lineups.
         </p>
+
+        <details class="player">
+          <summary style="font-weight:bold">
+            🍩 Today's Hockey Challenge Players
+            ${dailyAvailable ? "(" + challengePlayers.length + ")" : ""}
+          </summary>
+
+          ${!dailyAvailable
+            ? '<p>Today’s challenge selections are not available yet.</p>'
+            : `
+              <h3 style="color:#ff6577">
+                🔴 Out / Injured Reserve (${out.length})
+              </h3>
+              ${out.map(playerRow).join("") ||
+                '<p class="muted">None reported.</p>'}
+
+              <h3 style="color:#ffce69">
+                🟡 Day-to-Day / Other Concerns (${questionable.length})
+              </h3>
+              ${questionable.map(playerRow).join("") ||
+                '<p class="muted">None reported.</p>'}
+            `}
+        </details>
+
+        <details class="player">
+          <summary style="font-weight:bold">
+            🏒 All NHL Injuries (${data.players.length})
+          </summary>
+
+          ${teams.map(team => {
+            const roster = data.players
+              .filter(p => (p.team || "Unknown team") === team)
+              .sort((a,b) =>
+                Number(isOut(b)) - Number(isOut(a)) ||
+                a.name.localeCompare(b.name)
+              );
+
+            return `
+              <details class="player">
+                <summary style="font-weight:bold">
+                  ${escapeHTML(team)} (${roster.length})
+                </summary>
+                ${roster.map(playerRow).join("")}
+              </details>
+            `;
+          }).join("")}
+        </details>
       `;
 
-      for (const group of groups) {
-        list.innerHTML += `
-          <h3 style="color:${group.color}">
-            ${group.title} (${group.players.length})
-          </h3>
-        `;
-
-        group.players.sort((a,b) =>
-          a.name.localeCompare(b.name)
-        );
-
-        for (const p of group.players) {
-          list.innerHTML += `
-            <details class="player">
-              <summary style="color:${group.color}">
-                ${escapeHTML(p.name)} —
-                ${escapeHTML(p.status)}
-              </summary>
-              <p>${escapeHTML(p.team || "")}</p>
-              <p class="muted">
-                ${escapeHTML(p.description || p.details || "")}
-              </p>
-            </details>
-          `;
-        }
-      }
     } catch (error) {
       list.textContent = "Unable to load injury report.";
     }
