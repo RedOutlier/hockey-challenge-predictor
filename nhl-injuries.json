@@ -1,8 +1,8 @@
 {
   "source": "ESPN",
-  "updated": "2026-12-29T23:19:30.033732+00:00",
-  "source_timestamp": "2026-12-29T23:19:25Z",
-  "playerCount": 94,
+  "updated": "2026-12-30T17:32:43.227766+00:00",
+  "source_timestamp": "2026-12-30T17:32:38Z",
+  "playerCount": 91,
   "players": [
     {
       "name": "Ville Husso",
@@ -69,6 +69,14 @@
       "details": "The loss of Lindholm is devastating for Boston, as the veteran center was putting together his best season with the Bruins. Prior to going down, the 31-year-old forward had posted 11 goals, 22 points, a plus-3 rating, 52 shots on net, 16 hits and 11 blocked shots over 26 outings this season. In his absence, Matthew Poitras should see an elevated role in one of Boston's two middle-six center spots. Given his current timeline, Lindholm should have a chance to return prior to the end of the 2026-27 regular season."
     },
     {
+      "name": "Jack Quinn",
+      "team": "Buffalo Sabres",
+      "status": "Out",
+      "date": "2026-12-30T17:06Z",
+      "description": "Quinn (undisclosed) will miss Wednesday's game against Florida, per Mike Harrington of The Buffalo News.",
+      "details": "Quinn has 18 goals and 34 points in 39 appearances with Buffalo in 2026-27. He's considered day-to-day, so there's still a chance he'll play in Saturday's tilt against Tampa Bay. Quinn's exit from the lineup coincides with the return of Jason Zucker (upper body)."
+    },
+    {
       "name": "Josh Norris",
       "team": "Buffalo Sabres",
       "status": "Out",
@@ -83,14 +91,6 @@
       "date": "2026-12-28T16:59Z",
       "description": "Samuelsson (lower body) won't play against Detroit on Monday, but he is getting close to returning, per Justin Alpert and Jourdon LaBarber of the Sabres' official site.",
       "details": "Samuelsson joined his teammates for Monday's morning skate for the first time since suffering a lower-body injury against Calgary on Dec. 3. He remains on injured reserve for now but is considered day-to-day. Samuelsson has registered five goals, 16 points, 43 shots on net, 50 blocked shots and 33 hits in 28 appearances this season."
-    },
-    {
-      "name": "Jason Zucker",
-      "team": "Buffalo Sabres",
-      "status": "Injured Reserve",
-      "date": "2026-12-20T19:35Z",
-      "description": "ir",
-      "details": "ir"
     },
     {
       "name": "Noah Ostlund",
@@ -133,20 +133,12 @@
       "details": "Bedard and the Blackhawks elected to go the surgical route rather than rehabbing with respect to the 21-year-old's shoulder injury, and his recovery timeline has now come into focus. The 2023 No. 1 overall pick was placed on injured reserve Sunday, which freed up a roster spot for the team. Roman Kantserov has been centering the top line of late, and he looked good in that role with six points over the weekend in games against Calgary and Vancouver, so he could be the biggest beneficiary of Bedard's absence."
     },
     {
-      "name": "Logan O'Connor",
-      "team": "Colorado Avalanche",
-      "status": "Out",
-      "date": "2026-12-27T21:26Z",
-      "description": "out",
-      "details": "out"
-    },
-    {
       "name": "Mackenzie Blackwood",
       "team": "Colorado Avalanche",
-      "status": "Out",
-      "date": "2026-12-18T18:47Z",
-      "description": "Blackwood (ankle) underwent a procedure Friday and is expected to miss multiple more weeks, Jesse Montano of Altitude Sports Radio reports.",
-      "details": "Blackwood has dealt with an ankle injury since early December, and while he was initially ruled out for at least a week, head coach Jared Bednar said Friday that the injury wasn't getting better, which led to the decision for the netminder to undergo surgery. Blackwood will likely be sidelined until at least early January following Friday's procedure, while Scott Wedgewood and Ilya Nabokov should continue to handle goaltending duties in the near future."
+      "status": "Injured Reserve",
+      "date": "2026-12-29T23:27Z",
+      "description": "ir",
+      "details": "ir"
     },
     {
       "name": "Trent Miner",
@@ -239,10 +231,10 @@
     {
       "name": "Shakir Mukhamadullin",
       "team": "Edmonton Oilers",
-      "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "status": "Injured Reserve",
+      "date": "2026-12-30T15:12Z",
+      "description": "Mukhamadullin (undisclosed) was placed on injured reserve Wednesday.",
+      "details": "Mukhamadullin hasn't played since Dec. 17 because of the injury. He's recorded a goal and two points in 31 appearances with Edmonton in 2026-27. Josh Brown was recalled by the Oilers in a corresponding move."
     },
     {
       "name": "Trent Frederic",
@@ -311,10 +303,10 @@
     {
       "name": "Ivan Demidov",
       "team": "Montreal Canadiens",
-      "status": "Out",
-      "date": "2026-12-29T15:18Z",
-      "description": "Demidov (ankle) underwent successful surgery and is expected to miss at least four weeks, Eric Engels of Sportsnet reports Tuesday.",
-      "details": "Demidov had a small bone fragment removed that was dislodged and caused him recurring discomfort. The 21-year-old winger felt good in his initial return to action, but he reportedly felt his injury reaggravated during the team's 2-1 loss to Tampa Bay on Dec. 2. Prior to needing surgery, the rising star posted two points, 12 shots on net and seven hits across five appearances this season. He's expected to resume skating in four weeks, and should be stashed in fantasy hockey for the time being. In his absence, Florain Xhekaj was recalled from AHL Laval on Tuesday."
+      "status": "Injured Reserve",
+      "date": "2026-12-29T23:21Z",
+      "description": "ir",
+      "details": "ir"
     },
     {
       "name": "Dylan Larkin",
@@ -349,10 +341,10 @@
       "details": "ir"
     },
     {
-      "name": "Ross Colton",
-      "team": "Nashville Predators",
+      "name": "Anton Silaev",
+      "team": "New Jersey Devils",
       "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
+      "date": "2026-12-30T05:10Z",
       "description": "day-to-day",
       "details": "day-to-day"
     },
@@ -495,10 +487,10 @@
     {
       "name": "Michael Misa",
       "team": "San Jose Sharks",
-      "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
+      "status": "Out",
+      "date": "2026-12-29T23:10Z",
+      "description": "out",
+      "details": "out"
     },
     {
       "name": "Zack Ostapchuk",
@@ -541,6 +533,14 @@
       "details": "Dube suffered a neck injury early in the regular season and was initially expected to miss approximately eight weeks. He's now past that return timetable and isn't yet particularly close to returning to game action. A better idea of when Dube could be in the mix to suit up for games could come into focus once he's cleared for on-ice activities."
     },
     {
+      "name": "Brandon Hagel",
+      "team": "Tampa Bay Lightning",
+      "status": "Out",
+      "date": "2026-12-29T23:44Z",
+      "description": "Hagel (lower body) won't play against Nashville on Tuesday, according to Benjamin Pierce of the Lightning's official site.",
+      "details": "Hagel remains day-to-day and will miss his second straight game. This will be his 17th absence in 20 games since Nov. 17 due to a lingering lower-body injury. Hagel has registered 13 goals, 25 points, 84 shots on net, 15 blocked shots and 13 hits in 23 appearances this season."
+    },
+    {
       "name": "Sam O'Reilly",
       "team": "Tampa Bay Lightning",
       "status": "Injured Reserve",
@@ -563,14 +563,6 @@
       "date": "2026-12-29T17:34Z",
       "description": "out",
       "details": "out"
-    },
-    {
-      "name": "Brandon Hagel",
-      "team": "Tampa Bay Lightning",
-      "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
     },
     {
       "name": "Jake Guentzel",
@@ -707,22 +699,6 @@
       "date": "2026-09-29T17:03Z",
       "description": "ir-nr",
       "details": "ir-nr"
-    },
-    {
-      "name": "Rasmus Andersson",
-      "team": "Vegas Golden Knights",
-      "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
-    },
-    {
-      "name": "Victor Olofsson",
-      "team": "Vegas Golden Knights",
-      "status": "Day-To-Day",
-      "date": "2026-12-29T14:35Z",
-      "description": "day-to-day",
-      "details": "day-to-day"
     },
     {
       "name": "Brett Howden",
