@@ -1,280 +1,256 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "picks": {
     "1": [
       {
-        "name": "Cutter Gauthier",
-        "player_id": 8483445,
-        "team": "ANA",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Leon Draisaitl",
+        "player_id": 8477934,
+        "team": "EDM",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Artturi Lehkonen",
-        "player_id": 8477476,
-        "team": "COL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Connor McDavid",
+        "player_id": 8478402,
+        "team": "EDM",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Wyatt Johnston",
-        "player_id": 8482740,
-        "team": "DAL",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Steven Stamkos",
-        "player_id": 8474564,
-        "team": "NSH",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Tage Thompson",
+        "player_id": 8479420,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
         "name": "Auston Matthews",
         "player_id": 8479318,
         "team": "TOR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Lucas Raymond",
-        "player_id": 8482078,
-        "team": "DET",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Brady Tkachuk",
+        "player_id": 8480801,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Andrei Svechnikov",
-        "player_id": 8480830,
-        "team": "CAR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Sam Reinhart",
+        "player_id": 8477933,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Nick Suzuki",
-        "player_id": 8480018,
-        "team": "MTL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Adrian Kempe",
+        "player_id": 8477960,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Mark Stone",
-        "player_id": 8475913,
-        "team": "VGK",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Artemi Panarin",
+        "player_id": 8478550,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Cole Caufield",
-        "player_id": 8481540,
-        "team": "MTL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "David Pastrnak",
+        "player_id": 8477956,
+        "team": "BOS",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Jack Eichel",
-        "player_id": 8478403,
-        "team": "VGK",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Brock Boeser",
+        "player_id": 8478444,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Filip Forsberg",
-        "player_id": 8476887,
-        "team": "NSH",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Quinton Byfield",
+        "player_id": 8482124,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Nathan MacKinnon",
-        "player_id": 8477492,
-        "team": "COL",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Alex DeBrincat",
-        "player_id": 8479337,
-        "team": "DET",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Nikita Kucherov",
-        "player_id": 8476453,
-        "team": "TBL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Marco Rossi",
+        "player_id": 8482079,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
       }
     ],
     "2": [
       {
-        "name": "Matvei Michkov",
-        "player_id": 8484387,
-        "team": "PHI",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Alex Tuch",
+        "player_id": 8477949,
+        "team": "WSH",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Ivar Stenberg",
-        "player_id": 8486103,
-        "team": "SJS",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Alex Laferriere",
+        "player_id": 8482155,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Dylan Holloway",
-        "player_id": 8482077,
-        "team": "STL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Zach Benson",
+        "player_id": 8484145,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Matthew Knies",
-        "player_id": 8482720,
-        "team": "CBJ",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "William Nylander",
+        "player_id": 8477939,
+        "team": "TOR",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Mitch Marner",
-        "player_id": 8478483,
-        "team": "VGK",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Jonathan LekkerimÃ¤ki",
+        "player_id": 8483476,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Brandon Montour",
-        "player_id": 8477986,
+        "name": "Matthew Tkachuk",
+        "player_id": 8479314,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Rasmus Dahlin",
+        "player_id": 8480839,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Brayden Schenn",
+        "player_id": 8475170,
+        "team": "NYI",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Trevor Moore",
+        "player_id": 8479675,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Justin Sourdif",
+        "player_id": 8482088,
+        "team": "WSH",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Jared McCann",
+        "player_id": 8477955,
         "team": "SEA",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Jamie Benn",
-        "player_id": 8473994,
-        "team": "DAL",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Luke Evangelista",
-        "player_id": 8482146,
-        "team": "NJD",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Teuvo Teravainen",
-        "player_id": 8476882,
-        "team": "CHI",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Oliver Moore",
-        "player_id": 8484197,
-        "team": "CHI",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Barrett Hayton",
-        "player_id": 8480849,
-        "team": "UTA",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Ryan Strome",
-        "player_id": 8476458,
-        "team": "CGY",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
         "name": "Darren Raddysh",
         "player_id": 8478178,
         "team": "TOR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Alexandre Texier",
-        "player_id": 8480074,
-        "team": "MTL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Brad Marchand",
+        "player_id": 8473419,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Zachary L'Heureux",
-        "player_id": 8482742,
-        "team": "COL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Ty Mueller",
+        "player_id": 8484406,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Justin Danforth",
+        "player_id": 8479941,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
       }
     ],
     "3": [
       {
-        "name": "Teddy Blueger",
-        "player_id": 8476927,
-        "team": "TOR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Lars Eller",
+        "player_id": 8474189,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Mark Kastelic",
+        "player_id": 8480355,
+        "team": "BOS",
+        "round_time": "2026-12-30T16:00:00.000Z"
+      },
+      {
+        "name": "Andre Lee",
+        "player_id": 8481732,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
         "name": "Morgan Rielly",
         "player_id": 8476853,
         "team": "TOR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Kris Letang",
-        "player_id": 8471724,
-        "team": "PIT",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Aaron Ekblad",
+        "player_id": 8477932,
+        "team": "FLA",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Kevin Stenlund",
-        "player_id": 8478831,
-        "team": "UTA",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Scott Laughton",
+        "player_id": 8476872,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Noah Hanifin",
-        "player_id": 8478396,
-        "team": "VGK",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Beck Malenstyn",
+        "player_id": 8479359,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Atley Calvert",
-        "player_id": 8483833,
-        "team": "PIT",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Alex Turcotte",
+        "player_id": 8481532,
+        "team": "LAK",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Thomas Chabot",
-        "player_id": 8478469,
-        "team": "OTT",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Jason Dickinson",
+        "player_id": 8477450,
+        "team": "EDM",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Sam Dickinson",
-        "player_id": 8484806,
-        "team": "SJS",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Ryan Shea",
+        "player_id": 8478854,
+        "team": "EDM",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Artyom Levshunov",
-        "player_id": 8484783,
-        "team": "CHI",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Tyson Kozak",
+        "player_id": 8482896,
+        "team": "BUF",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Dakota Joshua",
-        "player_id": 8478057,
-        "team": "TOR",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Ivan Ivan",
+        "player_id": 8483930,
+        "team": "BOS",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Sam Malinski",
-        "player_id": 8484258,
-        "team": "COL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Kirill Kudryavtsev",
+        "player_id": 8483467,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
       },
       {
-        "name": "Mikael Pyyhtia",
-        "player_id": 8482451,
-        "team": "CBJ",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Liam O'Brien",
-        "player_id": 8477070,
-        "team": "UTA",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Jack Williams",
-        "player_id": 8485469,
-        "team": "CBJ",
-        "round_time": "2026-12-29T19:00:00.000Z"
-      },
-      {
-        "name": "Brett Berard",
-        "player_id": 8482132,
-        "team": "MTL",
-        "round_time": "2026-12-29T19:00:00.000Z"
+        "name": "Chase Wouters",
+        "player_id": 8481163,
+        "team": "VAN",
+        "round_time": "2026-12-30T16:00:00.000Z"
       }
     ]
   }
