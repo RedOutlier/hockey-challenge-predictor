@@ -1,262 +1,268 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "picks": {
     "1": [
       {
-        "name": "K. Connor",
-        "player_id": 8478398,
-        "team": "WPG",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "C. Gauthier",
+        "player_id": 8483445,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "W. Johnston",
-        "player_id": 8482740,
-        "team": "DAL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "K. Kaprizov",
+        "player_id": 8478864,
+        "team": "MIN",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "S. Aho",
-        "player_id": 8478427,
-        "team": "CAR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "S. Stamkos",
+        "player_id": 8474564,
+        "team": "NSH",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "A. Tuch",
-        "player_id": 8477949,
-        "team": "WSH",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "M. Boldy",
+        "player_id": 8481557,
+        "team": "MIN",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "J. Guentzel",
-        "player_id": 8477404,
-        "team": "TBL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "S. Reinhart",
+        "player_id": 8477933,
+        "team": "FLA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "A. Svechnikov",
-        "player_id": 8480830,
-        "team": "CAR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "J. Hughes",
+        "player_id": 8481559,
+        "team": "NJD",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "M. Stone",
-        "player_id": 8475913,
-        "team": "VGK",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "B. Tkachuk",
+        "player_id": 8480801,
+        "team": "FLA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "C. Caufield",
-        "player_id": 8481540,
-        "team": "MTL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "M. Celebrini",
+        "player_id": 8484801,
+        "team": "SJS",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "N. MacKinnon",
-        "player_id": 8477492,
-        "team": "COL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "T. Meier",
+        "player_id": 8478414,
+        "team": "NJD",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "A. DeBrincat",
-        "player_id": 8479337,
-        "team": "DET",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "F. Forsberg",
+        "player_id": 8476887,
+        "team": "NSH",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "J. Eichel",
-        "player_id": 8478403,
-        "team": "VGK",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "D. Pastrnak",
+        "player_id": 8477956,
+        "team": "BOS",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "M. Knies",
-        "player_id": 8482720,
-        "team": "CBJ",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      }
-    ],
-    "2": [
-      {
-        "name": "J. Snuggerud",
-        "player_id": 8483516,
-        "team": "STL",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "J. Blake",
-        "player_id": 8482809,
-        "team": "CAR",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "D. Batherson",
-        "player_id": 8480208,
-        "team": "OTT",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "M. Scheifele",
-        "player_id": 8476460,
-        "team": "WPG",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "M. Zibanejad",
-        "player_id": 8476459,
-        "team": "NYR",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "D. Holloway",
-        "player_id": 8482077,
-        "team": "STL",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "D. Toews",
-        "player_id": 8478038,
-        "team": "COL",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "R. Hintz",
-        "player_id": 8478449,
-        "team": "DAL",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "J. Compher",
-        "player_id": 8477456,
-        "team": "DET",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "D. Severson",
-        "player_id": 8476923,
-        "team": "CBJ",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "M. Backlund",
-        "player_id": 8474150,
-        "team": "CGY",
-        "round_time": "2026-12-31T14:00:00.000Z"
-      },
-      {
-        "name": "W. Carrier",
-        "player_id": 8477478,
-        "team": "CAR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "T. Bertuzzi",
+        "player_id": 8477479,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
         "name": "B. Rust",
         "player_id": 8475810,
         "team": "PIT",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "round_time": "2027-01-01T14:00:00.000Z"
+      }
+    ],
+    "2": [
+      {
+        "name": "N. Hischier",
+        "player_id": 8480002,
+        "team": "NJD",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "N. Cousins",
-        "player_id": 8476393,
-        "team": "OTT",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "B. Sennecke",
+        "player_id": 8484762,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "V. Björck",
-        "player_id": 8486025,
-        "team": "WPG",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "M. Michkov",
+        "player_id": 8484387,
+        "team": "PHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "F. Nazar",
+        "player_id": 8483493,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "C. Brown",
+        "player_id": 8477015,
+        "team": "NJD",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "M. Geekie",
+        "player_id": 8479987,
+        "team": "BOS",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "J. Peterka",
+        "player_id": 8482175,
+        "team": "BOS",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "M. Marchment",
+        "player_id": 8478975,
+        "team": "SJS",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "L. Evangelista",
+        "player_id": 8482146,
+        "team": "NJD",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "A. Frondell",
+        "player_id": 8485391,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "O. Moore",
+        "player_id": 8484197,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "J. Drury",
+        "player_id": 8480835,
+        "team": "NSH",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "R. Poehling",
+        "player_id": 8480068,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "S. Couturier",
+        "player_id": 8476461,
+        "team": "PHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
+      },
+      {
+        "name": "S. Colangelo",
+        "player_id": 8482118,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       }
     ],
     "3": [
       {
-        "name": "M. Sasson",
-        "player_id": 8484136,
-        "team": "NYR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "J. Trouba",
+        "player_id": 8476885,
+        "team": "SJS",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "N. Pionk",
-        "player_id": 8480145,
-        "team": "WPG",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "L. Eller",
+        "player_id": 8474189,
+        "team": "FLA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "K. Miller",
-        "player_id": 8480817,
-        "team": "CAR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "S. Vilmanis",
+        "player_id": 8483771,
+        "team": "FLA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "J. McBain",
-        "player_id": 8480855,
-        "team": "UTA",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "S. Solberg",
+        "player_id": 8484859,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "K. Stenlund",
-        "player_id": 8478831,
-        "team": "UTA",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "W. Kaiser",
+        "player_id": 8482176,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "N. Hanifin",
-        "player_id": 8478396,
-        "team": "VGK",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "T. Sanheim",
+        "player_id": 8477948,
+        "team": "PHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "K. Kolesar",
-        "player_id": 8478434,
-        "team": "DET",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "K. Letang",
+        "player_id": 8471724,
+        "team": "PIT",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "L. O'Connor",
-        "player_id": 8481186,
-        "team": "COL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "A. Ekblad",
+        "player_id": 8477932,
+        "team": "FLA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "O. Beck",
-        "player_id": 8483424,
-        "team": "MTL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "R. Ristolainen",
+        "player_id": 8477499,
+        "team": "PHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "I. Lundeström",
-        "player_id": 8480806,
-        "team": "CBJ",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "J. Spurgeon",
+        "player_id": 8474716,
+        "team": "MIN",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "H. Hodgson",
-        "player_id": 8478173,
-        "team": "OTT",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "A. Levshunov",
+        "player_id": 8484783,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "N. Laba",
-        "player_id": 8483690,
-        "team": "NYR",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "B. Skjei",
+        "player_id": 8476869,
+        "team": "NSH",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "J. Williams",
-        "player_id": 8485469,
-        "team": "CBJ",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "D. Nurse",
+        "player_id": 8477498,
+        "team": "SJS",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "E. Salomonsson",
-        "player_id": 8483510,
-        "team": "WPG",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "A. Wahlberg",
+        "player_id": 8484238,
+        "team": "ANA",
+        "round_time": "2027-01-01T14:00:00.000Z"
       },
       {
-        "name": "K. Capobianco",
-        "player_id": 8478476,
-        "team": "DAL",
-        "round_time": "2026-12-31T14:00:00.000Z"
+        "name": "L. Glendening",
+        "player_id": 8476822,
+        "team": "CHI",
+        "round_time": "2027-01-01T14:00:00.000Z"
       }
     ]
   }
